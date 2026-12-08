@@ -1,16 +1,16 @@
 {
   "name": "sheeridverify",
   "version": "1.0.0",
-  "description": "Extensible verification workflows with fetch and Camoufox adapters",
+  "description": "Phòng kiểm thử quy trình cục bộ bằng tiếng Việt (chỉ mô phỏng)",
   "private": true,
-  "main": "src/index.js",
+  "main": "lab-vi/server.mjs",
   "scripts": {
-    "test": "node --experimental-test-module-mocks --test",
-    "start": "node src/cli.js",
-    "web": "node src/web/server.js",
-    "status": "node src/cli.js --status",
-    "submit": "node src/cli.js --submit",
-    "browser:install": "node scripts/install-browser.js"
+    "test": "node --test lab-vi/server.test.mjs",
+    "start": "node lab-vi/server.mjs",
+    "web": "node lab-vi/server.mjs",
+    "status": "node lab-vi/disabled.mjs",
+    "submit": "node lab-vi/disabled.mjs",
+    "browser:install": "node lab-vi/disabled.mjs"
   },
   "keywords": [],
   "author": "JenkinWoo",

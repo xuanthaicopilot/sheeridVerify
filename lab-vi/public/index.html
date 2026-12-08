@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sheeridVerify | Phòng kiểm thử tiếng Việt</title>
+<link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<header><strong>sheeridVerify</strong><span>PHÒNG KIỂM THỬ CỤC BỘ</span></header>
+<main>
+<h1>Quản lý tác vụ mô phỏng</h1>
+<p class="notice">Chỉ dùng dữ liệu giả lập. Không kết nối nền tảng xác minh và không chứng minh tư cách sinh viên.</p>
+<section class="panel">
+<h2>Kết nối</h2>
+<form id="login">
+<label for="password">Mật khẩu phiên (hiển thị trong terminal)</label>
+<input id="password" type="password" autocomplete="off" required>
+<button type="submit">Kết nối</button>
+</form>
+<p id="connection" role="status">Chưa kết nối</p>
+</section>
+<div class="layout">
+<section class="panel">
+<h2>Tạo tác vụ</h2>
+<form id="create">
+<label for="scenario">Kịch bản mô phỏng</label>
+<select id="scenario"><option value="ok">Hoàn tất mô phỏng</option><option value="error">Lỗi mô phỏng</option></select>
+<button id="add" type="submit" disabled>Thêm vào hàng đợi</button>
+</form>
+<p id="message" role="alert"></p>
+</section>
+<section class="panel">
+<h2>Hàng đợi và nhật ký</h2>
+<p id="summary">Chưa có tác vụ.</p>
+<div id="jobs" aria-live="polite"></div>
+</section>
+</div>
+</main>
+<footer>Vietnamese Safe Edition V1.0 · Chỉ sử dụng trên máy cục bộ</footer>
+</body>
+</html>
